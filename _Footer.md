@@ -1,1 +1,1 @@
-**Learning 52 Technologies in 52 Weeks **— Edition 2018 
+**Learning 52 Technologies in 52 Weeks** — Edition 2018 
